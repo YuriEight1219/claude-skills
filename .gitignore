@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code ローカル設定（個人の設定ファイルは共有しない）
+.claude/settings.local.json
+.claude/launch.json
+
+# 一時ファイル
+*.tmp
+*.bak
+~$*
